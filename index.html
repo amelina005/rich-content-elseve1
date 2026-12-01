@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rich Content: Elseve Glycolic Gloss | Презентація для Prostor</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Технічні стилі імітації сайту Prostor (тільки для локального прев'ю) */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #222;
+    }
+    .preview-bar {
+      background: #1f1f24;
+      color: #fff;
+      padding: 10px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .preview-controls {
+      display: flex;
+      gap: 8px;
+    }
+    .preview-btn {
+      background: #33333b;
+      color: #fff;
+      border: 1px solid #4a4a55;
+      padding: 6px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    .preview-btn.active {
+      background: #e6007e;
+      border-color: #e6007e;
+    }
+    .prostor-header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 16px 32px;
+      margin-bottom: 24px;
+    }
+    .prostor-header__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .prostor-logo {
+      font-weight: 900;
+      font-size: 24px;
+      color: #e6007e;
+      letter-spacing: 1px;
+    }
+    .prostor-breadcrumbs {
+      max-width: 1200px;
+      margin: 0 auto 16px auto;
+      padding: 0 16px;
+      font-size: 13px;
+      color: #777;
+    }
+    .prostor-card-wrapper {
+      max-width: 1200px;
+      margin: 0 auto 60px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.04);
+      transition: max-width 0.35s ease;
+    }
+    /* Клас для імітації екрана смартфона під час показу */
+    .prostor-card-wrapper.is-mobile {
+      max-width: 390px;
+      padding: 12px;
+      border: 8px solid #222;
+      border-radius: 32px;
+    }
+    .prostor-tabs {
+      display: flex;
+      gap: 24px;
+      border-bottom: 2px solid #eeeeee;
+      margin-bottom: 28px;
+      padding-bottom: 12px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #888888;
+      overflow-x: auto;
+    }
+    .prostor-tabs span.active {
+      color: #e6007e;
+      position: relative;
+      white-space: nowrap;
+    }
+    .prostor-tabs span.active::after {
+      content: "";
+      position: absolute;
+      bottom: -14px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: #e6007e;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Панель керування для презентації -->
+  <div class="preview-bar">
+    <span>Режим презентації макета (локальна збірка)</span>
+    <div class="preview-controls">
+      <button class="preview-btn active" onclick="setView('desktop', this)">Десктоп (1200px)</button>
+      <button class="preview-btn" onclick="setView('mobile', this)">Смартфон (375px)</button>
+    </div>
+  </div>
+
+  <!-- Імітація шапки Prostor -->
+  <header class="prostor-header">
+    <div class="prostor-header__inner">
+      <div class="prostor-logo">PROSTOR</div>
+      <div style="font-size: 13px; color: #666;">Каталог / Догляд за волоссям / Бальзами</div>
+    </div>
+  </header>
+
+  <div class="prostor-breadcrumbs">
+    Головна › Волосся › Догляд за волоссям › Бальзам L'Oreal Paris Elseve Glycolic Gloss 200 мл
+  </div>
+
+  <!-- Контейнер картки товару -->
+  <main class="prostor-card-wrapper" id="viewportContainer">
+    <div class="prostor-tabs">
+      <span class="active">Опис товару</span>
+      <span>Характеристики</span>
+      <span>Склад</span>
+      <span>Відгуки (14)</span>
+    </div>
+
+    <!-- =============================================================== -->
+    <!-- ПОЧАТОК РІЧ-КОНТЕНТУ                                            -->
+    <!-- =============================================================== -->
+    <div class="rc-elseve-gloss">
+
+      <!-- БЛОК 1: HERO-БАНЕР -->
+      <section class="rc-eg-hero">
+        <div class="rc-eg-hero__content">
+          <span class="rc-eg-badge">L'Oréal Paris Elseve</span>
+          <h2 class="rc-eg-hero__title">Бальзам <span>Glycolic Gloss</span> для дзеркального блиску волосся</h2>
+          <p class="rc-eg-subtitle">
+            Інноваційна формула з гліколевою кислотою миттєво запечатує кутикулу, розгладжує тьмяні пасма та дарує волоссю салонну шовковистість без обтяження.
+          </p>
+          <div class="rc-eg-hero__stat">
+            <span class="rc-eg-hero__stat-num">×1.5</span>
+            <span class="rc-eg-hero__stat-text">більше дзеркального блиску<br>вже після першого застосування*</span>
+          </div>
+        </div>
+        <div class="rc-eg-hero__media">
+          <img src="img/bottle.webp" alt="Бальзам L'Oreal Paris Elseve Glycolic Gloss 200 мл" loading="lazy">
+        </div>
+      </section>
+
+      <!-- БЛОК 2: АКТИВНІ КОМПОНЕНТИ -->
+      <section class="rc-eg-section rc-eg-section--soft">
+        <div class="rc-eg-text-center">
+          <h3 class="rc-eg-title">Як працює формула з AHA-кислотами?</h3>
+          <p class="rc-eg-subtitle">
+            Пошкоджене та пористе волосся має підняті лусочки кутикули, через що воно погано відбиває світло й виглядає тьмяним. Комплекс кислот вирівнює поверхню кожної волосини.
+          </p>
+        </div>
+
+        <div class="rc-eg-ingredients">
+          <div class="rc-eg-ing-card">
+            <div class="rc-eg-ing-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h4 class="rc-eg-ing-card__title">Гліколева кислота</h4>
+            <p class="rc-eg-ing-card__desc">М'яко згладжує та запечатує кутикулу волосся, створюючи ідеально рівну поверхню для відбиття світла.</p>
+          </div>
+
+          <div class="rc-eg-ing-card">
+            <div class="rc-eg-ing-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <h4 class="rc-eg-ing-card__title">Молочна кислота</h4>
+            <p class="rc-eg-ing-card__desc">Додатково пом'якшує жорсткі та неслухняні пасма, роблячи їх еластичними та приємними на дотик.</p>
+          </div>
+
+          <div class="rc-eg-ing-card">
+            <div class="rc-eg-ing-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg>
+            </div>
+            <h4 class="rc-eg-ing-card__title">Гліцерин та екстракт лимона</h4>
+            <p class="rc-eg-ing-card__desc">Підтримують оптимальний гідробаланс по всій довжині, надаючи свіжості та живого сяйва.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК 3: КЛЮЧОВІ ПЕРЕВАГИ -->
+      <section class="rc-eg-section">
+        <div class="rc-eg-benefits">
+          <div class="rc-eg-benefits__img">
+            <img src="img/hair-gloss.webp" alt="Ефект гладенького блискучого волосся після бальзаму Elseve" loading="lazy">
+          </div>
+          <div class="rc-eg-benefits__list">
+            <h3 class="rc-eg-title">Чому варто обрати Elseve Glycolic Gloss?</h3>
+            
+            <div class="rc-eg-benefits__item">
+              <div class="rc-eg-benefits__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4 class="rc-eg-benefits__item-title">Легке розчісування без сплутування</h4>
+                <p class="rc-eg-benefits__item-text">Кремова текстура рівномірно огортає пасма та зменшує ламкість під час розчісування.</p>
+              </div>
+            </div>
+
+            <div class="rc-eg-benefits__item">
+              <div class="rc-eg-benefits__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4 class="rc-eg-benefits__item-title">Жодного обтяження чи жирності</h4>
+                <p class="rc-eg-benefits__item-text">Бальзам легко змивається водою, залишаючи волосся розсипчастим та об'ємним.</p>
+              </div>
+            </div>
+
+            <div class="rc-eg-benefits__item">
+              <div class="rc-eg-benefits__check">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <h4 class="rc-eg-benefits__item-title">Етичний склад та еко-паковання</h4>
+                <p class="rc-eg-benefits__item-text">Засіб не тестується на тваринах, а флакон об'ємом 200 мл виготовлений із переробленого пластику.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК 4: СПОСІБ ЗАСТОСУВАННЯ -->
+      <section class="rc-eg-section rc-eg-section--soft">
+        <div class="rc-eg-text-center">
+          <h3 class="rc-eg-title">Усього 3 хвилини для салонного результату</h3>
+          <p class="rc-eg-subtitle">Підходить для щоденного догляду за тьмяним, ослабленим та пошкодженим волоссям.</p>
+        </div>
+
+        <div class="rc-eg-steps">
+          <div class="rc-eg-step">
+            <div class="rc-eg-step__num">01</div>
+            <h4 class="rc-eg-step__title">Нанесення</h4>
+            <p class="rc-eg-step__text">Після миття голови нанесіть бальзам на вологе чисте волосся по всій довжині, уникаючи коренів.</p>
+          </div>
+
+          <div class="rc-eg-step">
+            <div class="rc-eg-step__num">02</div>
+            <h4 class="rc-eg-step__title">Витримка 2–3 хв</h4>
+            <p class="rc-eg-step__text">Залиште засіб на 2–3 хвилини, щоб активні кислоти встигли згладити кутикулу волосини.</p>
+          </div>
+
+          <div class="rc-eg-step">
+            <div class="rc-eg-step__num">03</div>
+            <h4 class="rc-eg-step__title">Змивання</h4>
+            <p class="rc-eg-step__text">Ретельно змийте теплою водою та насолоджуйтеся гладкістю й сяйвом пасом.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- БЛОК 5: КОМПЛЕКСНИЙ ДОГЛЯД -->
+      <section class="rc-eg-routine">
+        <div>
+          <h3 class="rc-eg-routine__title">Посильте сяйво з комплексною рутиною Glycolic Gloss</h3>
+          <p class="rc-eg-routine__text">Для максимального ефекту ламінування поєднуйте бальзам із шампунем та маскою цієї ж лінійки від L'Oréal Paris.</p>
+        </div>
+        <div class="rc-eg-routine__tag">
+          Крок 2 у догляді<br>Очищення → Бальзам → Маска
+        </div>
+      </section>
+
+    </div>
+    <!-- =============================================================== -->
+    <!-- КІНЕЦЬ РІЧ-КОНТЕНТУ                                             -->
+    <!-- =============================================================== -->
+
+  </main>
+
+  <script>
+    // Скрипт ТІЛЬКИ для кнопок перемикання вигляду на презентації
+    function setView(mode, btn) {
+      const container = document.getElementById('viewportContainer');
+      document.querySelectorAll('.preview-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      
+      if (mode === 'mobile') {
+        container.classList.add('is-mobile');
+      } else {
+        container.classList.remove('is-mobile');
+      }
+    }
+  </script>
+
+</body>
+</html>
